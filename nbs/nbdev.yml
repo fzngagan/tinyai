@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "tinyai"
+  site-url: "https://fzngagan.github.io/tinyai"
+  description: "a deep learning framework for tinygrad"
+  repo-branch: main
+  repo-url: "https://github.com/fzngagan/tinyai"
