@@ -5,4 +5,10 @@ d = { 'settings': { 'branch': 'main',
                 'doc_host': 'https://fzngagan.github.io',
                 'git_url': 'https://github.com/fzngagan/tinyai',
                 'lib_path': 'tinyai'},
-  'syms': {'tinyai.core': {'tinyai.core.foo': ('core.html#foo', 'tinyai/core.py')}}}
+  'syms': { 'tinyai.core': { 'tinyai.core.Dataset': ('core.html#dataset', 'tinyai/core.py'),
+                             'tinyai.core.Dataset.__getitem__': ('core.html#dataset.__getitem__', 'tinyai/core.py'),
+                             'tinyai.core.Dataset.__init__': ('core.html#dataset.__init__', 'tinyai/core.py'),
+                             'tinyai.core.Dataset.__len__': ('core.html#dataset.__len__', 'tinyai/core.py'),
+                             'tinyai.core.accuracy': ('core.html#accuracy', 'tinyai/core.py'),
+                             'tinyai.core.fit': ('core.html#fit', 'tinyai/core.py'),
+                             'tinyai.core.report': ('core.html#report', 'tinyai/core.py')}}}
