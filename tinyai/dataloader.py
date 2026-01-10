@@ -4,9 +4,9 @@
 __all__ = ['BatchLoader', 'hf_collate']
 
 # %% ../nbs/00_dataloader.ipynb 1
-from tinygrad import Tensor
+from tinygrad import Tensor,dtypes
 
-# %% ../nbs/00_dataloader.ipynb 2
+# %% ../nbs/00_dataloader.ipynb 3
 from tinyloader.loader import Loader
 import numpy as np
 
@@ -24,11 +24,11 @@ class BatchLoader(Loader):
     def post_process(self, response):
         from tinygrad import Tensor
         x, y = response
-        return Tensor(x).contiguous().realize(), Tensor(y).contiguous().realize()
+        return Tensor(x, dtype=dtypes.float32).contiguous().realize(), Tensor(y).contiguous().realize()
 
-# %% ../nbs/00_dataloader.ipynb 3
+# %% ../nbs/00_dataloader.ipynb 4
 def hf_collate(b):
-    xs = np.array(b['image'])
+    xs = np.array(b['image'])/255
     ys = np.array(b['label'])
     len_b = xs.shape[0]
     
